@@ -2,6 +2,10 @@
 
 A desktop application for running Kotlin scripts built using Jetpack Compose Desktop. 
 
+### 
+Demo video:
+<video src="https://github.com/user-attachments/assets/78b68abc-37eb-4653-bcff-c80321620be1" controls width="720"></video>
+
 ### Using Gradle Wrapper 
 
 The project includes a Gradle wrapper (`gradlew`), so you don't need to install Gradle separately.
