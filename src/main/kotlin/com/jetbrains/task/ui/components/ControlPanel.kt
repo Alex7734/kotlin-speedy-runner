@@ -1,4 +1,4 @@
-package com.jetbrains.task
+package com.jetbrains.task.ui.components
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.material.icons.Icons
@@ -9,6 +9,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import com.jetbrains.task.resources.Strings
 
 @Composable
 fun ControlPanel(
@@ -18,17 +19,16 @@ fun ControlPanel(
         modifier: Modifier = Modifier
 ) {
     Row(
-            modifier = modifier.fillMaxWidth(),
+            modifier = modifier.fillMaxWidth().padding(top = 12.dp, start = 12.dp, end = 12.dp),
             horizontalArrangement = Arrangement.SpaceBetween,
             verticalAlignment = Alignment.CenterVertically
     ) {
         Button(onClick = onRunClick, enabled = !isRunning, modifier = Modifier.height(48.dp)) {
             Icon(Icons.Default.PlayArrow, contentDescription = null)
             Spacer(Modifier.width(8.dp))
-            Text("Run Script")
+            Text(Strings.ControlPanel.RUN_SCRIPT)
         }
 
-        // Status text on the right
         Text(
                 text = statusText,
                 style = MaterialTheme.typography.bodyMedium,

@@ -8,6 +8,8 @@ fun fib(n: Int?): Long {
         else -> fib(n - 1) + fib(n - 2)
     }
 }
+
+
 var N: Int? = null
 while (N == null) {
     print("Enter the number: ")
@@ -17,6 +19,8 @@ while (N == null) {
         println("Please enter a valid number.")
     }
 }
+
+
 
 println("Calculating the $N-th Fibonacci number...")
 val result = fib(N)
